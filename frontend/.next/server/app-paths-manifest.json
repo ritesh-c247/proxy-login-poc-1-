@@ -1,0 +1,12 @@
+{
+  "/not-found": "app/not-found.js",
+  "/login/page": "app/login/page.js",
+  "/proxy-entry/page": "app/proxy-entry/page.js",
+  "/(shell)/users/page": "app/(shell)/users/page.js",
+  "/(shell)/users/[id]/page": "app/(shell)/users/[id]/page.js",
+  "/(shell)/dashboard/page": "app/(shell)/dashboard/page.js",
+  "/(shell)/drivers/page": "app/(shell)/drivers/page.js",
+  "/(shell)/organization/page": "app/(shell)/organization/page.js",
+  "/(shell)/profile/page": "app/(shell)/profile/page.js",
+  "/(shell)/policy/page": "app/(shell)/policy/page.js"
+}
